@@ -88,13 +88,13 @@ e.) Logo – Docusign.
  
     According to Header analysis: SPF = Pass, DKIM = Pass, DMARC = Pass.
       
-    b.)	SCL, BCL scores
+       b.)SCL, BCL scores
     
         SCL: 9, BCL: 0
         
-      SCL 9 means the message was evaluated as High confidence spam (sent to Junk or Quarantined), and BCL 0 means Microsoft does not consider it bulk mail.
+    SCL 9 means the message was evaluated as High confidence spam (sent to Junk or Quarantined), and BCL 0 means Microsoft does not consider it bulk mail.
 
-    c.)	From and return to path are same?
+       c.)From and return to path are same?
     
           al.bird@consilio.com  – yes both are same
 
