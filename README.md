@@ -86,7 +86,7 @@ e.) Logo – Docusign.
 
 ### 3.	Header analysis: Via MXTOOLBOX 
  
-      According to Header analysis: SPF = Pass, DKIM = Pass, DMARC = Pass.
+    According to Header analysis: SPF = Pass, DKIM = Pass, DMARC = Pass.
       
     b.)	SCL, BCL scores
     
