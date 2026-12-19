@@ -84,7 +84,7 @@ e.) Logo – Docusign.
 
   <img width="940" height="574" alt="image" src="https://github.com/user-attachments/assets/48e894e4-83f8-4d09-b456-b26f54926ca4" />
 
-3.	Header analysis: Via MXTOOLBOX 
+### 3.	Header analysis: Via MXTOOLBOX 
  
       According to Header analysis: SPF = Pass, DKIM = Pass, DMARC = Pass.
       
@@ -98,7 +98,7 @@ e.) Logo – Docusign.
     
           al.bird@consilio.com  – yes both are same
 
-4.) URL/Attachments are submitted to dynamic malware analysis (Any.run):
+### 4.) URL/Attachments are submitted to dynamic malware analysis (Any.run):
 
   <img width="940" height="504" alt="image" src="https://github.com/user-attachments/assets/c4ab3c7c-0597-40a1-9937-d3e39bf6fb82" />
 
@@ -123,7 +123,7 @@ hxxps[://]u28165663[.]ct[.]sendgrid[.]net/ls/click?upn=QuX5-2Fce9xvtMoZhOnYFgoMN
 
 We need to perform the following remediation actions.
 
-Remediation actions:
+### Remediation actions:
 
 
 1.	Check how many of them have received this email-from email Gateway. More the numbers-higher the priority.
@@ -137,7 +137,7 @@ Remediation actions:
 5.	In case of Credential Harvesting attack – raise an incident to the IT helpdesk or the IAM team to change the password for all those users who accessed the link.
 
 
-Observations, Analysis and Conclusion of the incident:
+### Observations, Analysis and Conclusion of the incident:
 
 From email address: al.bird@consilio.com>
 To email address: d0f415b0-ed93-425a-a667-899758cdcb3f@eu.phisher.knowbe4.com 
@@ -163,13 +163,15 @@ They have been marked as Malicious on VT and URLvoid.
 
 Conclusion: This is a Phishing email.
 
-Action Taken: 
+### Action Taken: 
+
 1.	Block the Sender domain, IP, URL on Microsoft Defender of endpoint.
 2.	Soft deleted the emails using Microsoft Defender of endpoint. (MDO) for all the users.
 3.	Block the sender email address, and the Domain on the email gateway example: Mimecast
 4.	In case of Credential Harvesting attack – raise an incident to the IT helpdesk or the IAM team to change the password for all those users who accessed the link.
 
-Next step:
+### Next step:
+
 	Closing the incident as True positive.
 
 
