@@ -50,7 +50,7 @@ IMPORANT NOTE: Please refer to the "Steps" section, which is followed after this
 
 ## Steps:
 
-1.	Email Body Analysis:
+### 1.	Email Body Analysis:
 
 a.) Is the email poorly written – Yes
 
@@ -62,7 +62,7 @@ e.) Logo – Docusign.
 
 <img width="940" height="480" alt="image" src="https://github.com/user-attachments/assets/e74da08f-8df8-4bb9-a729-146f77be36c6" />
 
-2.	Sender Analysis:
+### 2.	Sender Analysis:
 
   a.)	Reputation the sender domain.
 
